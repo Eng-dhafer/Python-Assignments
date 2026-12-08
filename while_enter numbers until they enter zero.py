@@ -1,0 +1,9 @@
+total=0
+count=0
+number=int(input("enter a number:"))
+while number !=0:
+    total+=number
+    count +=1
+    number=int(input("enter a number:"))
+print("total=",total)
+print("count=",count)
